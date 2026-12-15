@@ -7,6 +7,7 @@ import Hero from '../components/sections/Hero';
 
 // Lazy load non-critical components
 const PainPoints = lazy(() => import('../components/sections/PainPoints'));
+const Products = lazy(() => import('../components/sections/Products'));
 const Services = lazy(() => import('../components/sections/Services'));
 const Portfolio = lazy(() => import('../components/sections/Portfolio'));
 const Workflow = lazy(() => import('../components/sections/Workflow'));
@@ -105,6 +106,7 @@ const HomePage = () => {
             <Portfolio />
             <Workflow />
             <FAQ />
+            <Products />
           </Suspense>
         </main>
         <Footer />

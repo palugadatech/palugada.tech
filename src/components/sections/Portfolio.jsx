@@ -11,7 +11,7 @@ const Portfolio = () => {
   const projects = [
     {
       title: "Berlian90",
-      category: "CRM & Loyalty Platform",
+      category: "CRM & Loyalty Platform (Sistem Custom)",
       link: "https://berlian90.com/",
       image: "/portofolio/berlian90.png",
       tag: "Enterprise",
@@ -22,7 +22,7 @@ const Portfolio = () => {
     },
     {
       title: "SafeMind",
-      category: "AI-powered Website",
+      category: "AI-powered Website (Sistem Custom)",
       link: "https://safe-mind-palugadatech.vercel.app/",
       image: "/portofolio/safe-mind.png",
       tag: "AI Application",
@@ -41,18 +41,18 @@ const Portfolio = () => {
       isPrivate: true,
     },
     {
-      title: "Brama2689",
-      category: "Personal Portfolio",
-      link: "https://cv-brama.vercel.app/",
-      image: "/portofolio/brama.png",
-      tag: "Branding",
+      title: "Percetakan",
+      category: "Desktop Application (Sistem Custom)",
+      link: "#",
+      image: "/portofolio/percetakan.png",
+      tag: "Enterprise",
       description:
-        "Digital resume & portfolio dengan pendekatan desain personal yang elegan untuk memperkuat branding profesional.",
-      isPrivate: false,
+        "Aplikasi desktop operasional percetakan untuk kasir, pesanan, pembayaran, piutang, dan pemantauan produksi.",
+      isPrivate: true,
     },
     {
       title: "Putra Interior",
-      category: "Service & Portfolio",
+      category: "Service & Portfolio (Hadir Online)",
       link: "https://putra-interior.vercel.app/",
       image: "/portofolio/saputra-interior.png",
       tag: "Freelance",

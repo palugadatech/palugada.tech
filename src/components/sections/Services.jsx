@@ -48,7 +48,7 @@ const Services = () => {
         "Revisi 6x",
       ],
       cta: "Tingkatkan Kredibilitas",
-      isPopular: true,
+      isPopular: false,
     },
     {
       id: "commerce",
@@ -86,7 +86,7 @@ const Services = () => {
         "Maintenance & Support Prioritas",
       ],
       cta: "Konsultasi Strategi Gratis",
-      isPopular: false,
+      isPopular: true,
     },
   ];
   const addOns = [
