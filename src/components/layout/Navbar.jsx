@@ -18,6 +18,7 @@ const Navbar = () => {
 
   const navLinks = [
     { name: 'Layanan', href: '#services' },
+    { name: 'Products', href: '#products' },
     { name: 'Portfolio', href: '#portfolio' },
     { name: 'Cara Kerja', href: '#workflow' },
     { name: 'FAQ', href: '#faq' },
